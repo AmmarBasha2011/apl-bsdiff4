@@ -1,20 +1,20 @@
 {
-  "name": "bsdiff4",
-  "package": "bsdiff4",
-  "version": "1.0.0",
-  "title": "مكتبة bsdiff4 — مكتبة bsdiff4 للغة APL للغة APL",
-  "description": "مكتبة bsdiff4 للغة APL. كلمات عربية للغة APL تلف حزمة bsdiff4.",
-  "entry": "bsdiff4_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bsdiff4"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bsdiff4"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bsdiff4"
+ "name": "bsdiff4",
+ "package": "bsdiff4",
+ "version": "1.0.0",
+ "title": "مكتبة bsdiff4 للغة APL",
+ "description": "مكتبة bsdiff4 للغة APL. كلمات عربية للغة APL تلف حزمة bsdiff4.",
+ "entry": "bsdiff4_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bsdiff4"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bsdiff4"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bsdiff4"
 }
