@@ -3,7 +3,7 @@
  "package": "bsdiff4",
  "version": "1.0.0",
  "title": "مكتبة bsdiff4 للغة APL",
- "description": "مكتبة bsdiff4 للغة APL. كلمات عربية للغة APL تلف حزمة bsdiff4.",
+ "description": "فروق الملفات الثنائية وتطبيقها بأسماء عربية: قراءة الرقع والبيانات.",
  "entry": "bsdiff4_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
